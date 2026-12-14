@@ -1,0 +1,6 @@
+<resources>
+    <color name="cashbook_primary">#0F348C</color>
+    <color name="cashbook_primary_dark">#061844</color>
+    <color name="cashbook_accent">#1D56D8</color>
+    <color name="ic_launcher_background">#0F348C</color>
+</resources>
